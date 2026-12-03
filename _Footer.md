@@ -1,1 +1,1 @@
-Generated from [`docs/SOP.md`](https://github.com/JimGat/usb-forensics/blob/v1.0.0/docs/SOP.md) and the README at **v1.0.0**. Don't edit the wiki directly: change the repo docs and run `tools/publish_wiki.sh`.
+Generated from [`docs/SOP.md`](https://github.com/JimGat/usb-forensics/blob/main/docs/SOP.md), [`data/dependencies.json`](https://github.com/JimGat/usb-forensics/blob/main/data/dependencies.json) and the README at **v1.0.0-3-g32f5d62**. Don't edit the wiki directly: change the repo docs and run `tools/publish_wiki.sh`.

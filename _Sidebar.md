@@ -18,4 +18,6 @@
 - [4. Interpreting results](Standard-Operating-Procedure#4-interpreting-results)
 - [5. Known limitations](Standard-Operating-Procedure#5-known-limitations)
 
+**[[Dependencies|Dependencies]]**
+
 [Source code](https://github.com/JimGat/usb-forensics)
