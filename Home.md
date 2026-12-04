@@ -1,5 +1,9 @@
 # usb-forensics
 
+![PinZero Labs P-trace logo](https://github.com/JimGat/usb-forensics/blob/main/docs/assets/pinzero-p-trace-logo.png)
+
+**A PinZero Labs project** · [pinzerolabs.com](https://pinzerolabs.com)
+
 Toolkit and SOP for safely analyzing **unknown / suspect USB devices** on a sacrificial
 Linux analysis host (Debian-family primary; Fedora, Arch and openSUSE also supported, see
 [Dependencies](Dependencies)):

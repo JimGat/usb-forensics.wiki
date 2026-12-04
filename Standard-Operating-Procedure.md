@@ -1,4 +1,6 @@
 
+**PinZero Labs** · [pinzerolabs.com](https://pinzerolabs.com)
+
 **Principle:** the suspect device is connected **once**, to a **sacrificial,
 quarantined host**, long enough to (1) record what it is and how it behaves and
 (2) take a verified read-only image. All further work happens on the image. The
